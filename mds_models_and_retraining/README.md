@@ -157,8 +157,8 @@ The original repository can be found at https://github.com/bhavyaupadhyayy/ecoli
 It contains several figures, progress reports, and some experiments that are not reported here.
 
 Contributors:
-    - Ravi Shende
-    - Bhavya Upadhyay
-    - Sayan Andrews
-    - Ben Avny
-    - Tyler Crosbie
+- Ravi Shende
+- Bhavya Upadhyay
+- Sayan Andrews
+- Ben Avny
+- Tyler Crosbie
