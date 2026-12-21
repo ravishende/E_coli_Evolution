@@ -156,7 +156,6 @@ def main():
     create_folders()
     find_varied_model_inputs()
     run_many()
-    if args.top_n_results
 
 def find_varied_model_inputs():
     varied_model_inputs = {model:[] for model in models}
